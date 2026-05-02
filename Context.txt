@@ -1,0 +1,5 @@
+# Context
+
+Background information about this project that Claude should be aware of.
+
+<!-- Add project context here as we go -->

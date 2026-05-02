@@ -1,0 +1,5 @@
+# Claude
+
+Instructions and preferences for how Claude should work in this project.
+
+<!-- Add your instructions here as we go -->
